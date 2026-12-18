@@ -1,11 +1,9 @@
 module github.com/wealdtech/execd
 
-go 1.22.7
-
-toolchain go1.23.2
+go 1.25
 
 require (
-	github.com/attestantio/go-execution-client v0.10.2
+	github.com/attestantio/go-execution-client v0.11.0
 	github.com/aws/aws-sdk-go v1.55.6
 	github.com/fsnotify/fsnotify v1.8.0
 	github.com/holiman/uint256 v1.3.2
